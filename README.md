@@ -57,7 +57,7 @@ either.
 | `langevin25` | P. Langevin, data file `apn-11888039-may-2025-8.txt.gz` (May 2025): 11,888,039 functions | https://langevin.univ-tln.fr/data/apns/ |
 | `kuznetsov26` | O. Kuznetsov, *Quadratic APN functions in dimension 8 via Gröbner basis search*, arXiv:2606.11967: 566 functions | Zenodo 10.5281/zenodo.20626047 |
 | `bgp26` | J. Baudrin, A. Galissant, L. Perrin, *Exploring the Set of APN Functions*, IACR ePrint 2026/2799: the 3,833 classes that are new there | Zenodo 10.5281/zenodo.24006393 (`8_bit_compact.db`, decoded with `tools/decode_bgp26.py`) |
-| `bellini26` | E. Bellini, *How many quadratic APN functions are there in dimension eight?*, IACR ePrint (to appear): the classes that were in no published list when its searches found them | `n8/luts/` |
+| `bellini26` | E. Bellini, *How many quadratic APN functions are there in dimension eight?*, [IACR ePrint 2026/3106](https://eprint.iacr.org/2026/3106): the classes that were in no published list when its searches found them | `n8/luts/` |
 
 A class can have several sources. For example, 4,189 classes of `bellini26` are also in `bgp26` or in
 `langevin25`.
